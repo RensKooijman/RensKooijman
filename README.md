@@ -117,9 +117,9 @@
 <a href="https://psnprofiles.com/oelimoe"><img src="https://card.psnprofiles.com/2/oelimoe.png" border="0"></a>
 - 🏅 **Motto:**  
   > Nothing is impossible, they are only hard to do.  
-  > There is no must, there is only can, and with effort everything can be done.
-  > Practice makes perfect.
-
+  > There is no must, there is only can, and with effort everything can be done.  
+  > Practice makes perfect.  
+  > A jack of all trades is a master of none, but oftentimes better than a master of one.
 ---
 
 ### 🌐 Connect with Me
