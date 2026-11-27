@@ -65,6 +65,8 @@
 [![JSON](https://img.shields.io/badge/JSON-000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org)
 [![LanguageTool API](https://img.shields.io/badge/LanguageTool%20Api-45A1FC.svg?style=for-the-badge&logo=LanguageTool&logoColor=white)](https://languagetool.org)
 [![ngrok](https://img.shields.io/badge/ngrok-1F1E37.svg?style=for-the-badge&logo=ngrok&logoColor=white)](https://ngrok.com)
+[![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)](https://nestjs.com/)
 
 ### ☁️ Cloud & DevOps
 [![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
